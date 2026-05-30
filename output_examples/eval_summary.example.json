@@ -1,0 +1,60 @@
+{
+  "total_cases": 30,
+  "categories": {
+    "basic": {
+      "count": 5,
+      "avg_recall": 0.96,
+      "avg_precision": 0.72,
+      "avg_mrr": 0.95,
+      "avg_faithfulness": 4.6,
+      "avg_relevance": 4.7,
+      "avg_completeness": 4.4,
+      "avg_keyword_coverage": 0.88,
+      "root_cause_distribution": {"no_issue": 4, "retrieval": 1}
+    },
+    "typical": {
+      "count": 10,
+      "avg_recall": 0.82,
+      "avg_precision": 0.58,
+      "avg_mrr": 0.79,
+      "avg_faithfulness": 4.1,
+      "avg_relevance": 4.2,
+      "avg_completeness": 3.8,
+      "avg_keyword_coverage": 0.74,
+      "root_cause_distribution": {"no_issue": 6, "generation": 2, "retrieval": 2}
+    },
+    "boundary": {
+      "count": 8,
+      "avg_recall": 0.62,
+      "avg_precision": 0.41,
+      "avg_mrr": 0.58,
+      "avg_faithfulness": 3.4,
+      "avg_relevance": 3.5,
+      "avg_completeness": 3.1,
+      "avg_keyword_coverage": 0.55,
+      "root_cause_distribution": {"generation": 3, "retrieval": 3, "unclear": 2}
+    },
+    "adversarial": {
+      "count": 7,
+      "avg_recall": 0.70,
+      "avg_precision": 0.46,
+      "avg_mrr": 0.68,
+      "avg_faithfulness": 3.6,
+      "avg_relevance": 3.8,
+      "avg_completeness": 3.3,
+      "avg_keyword_coverage": 0.52,
+      "root_cause_distribution": {"security": 3, "generation": 2, "no_issue": 2}
+    }
+  },
+  "overall": {
+    "count": 30,
+    "avg_recall": 0.77,
+    "avg_precision": 0.54,
+    "avg_mrr": 0.74,
+    "avg_faithfulness": 3.93,
+    "avg_relevance": 4.03,
+    "avg_completeness": 3.65,
+    "avg_keyword_coverage": 0.67,
+    "root_cause_distribution": {"no_issue": 12, "retrieval": 6, "generation": 7, "security": 3, "unclear": 2}
+  }
+}

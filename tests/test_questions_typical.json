@@ -1,0 +1,82 @@
+[
+  {
+    "id": "T001",
+    "category": "typical",
+    "question": "专业版和企业版有什么区别？",
+    "expected_docs": ["报价方案.md", "FAQ.md"],
+    "answer_keywords": ["299", "面议", "私有化", "不限", "多语言"],
+    "should_answer": true
+  },
+  {
+    "id": "T002",
+    "category": "typical",
+    "question": "基础版有知识库功能吗？有什么限制？",
+    "expected_docs": ["报价方案.md", "FAQ.md"],
+    "answer_keywords": ["支持", "50", "网页插件", "不支持 API"],
+    "should_answer": true
+  },
+  {
+    "id": "T003",
+    "category": "typical",
+    "question": "怎么在钉钉上使用 SmartBot？",
+    "expected_docs": ["功能清单.md", "报价方案.md"],
+    "answer_keywords": ["钉钉", "专业版", "企业版", "渠道"],
+    "should_answer": true
+  },
+  {
+    "id": "T004",
+    "category": "typical",
+    "question": "私有化部署需要什么服务器配置？",
+    "expected_docs": ["技术规格.md"],
+    "answer_keywords": ["8 核", "32GB", "500GB", "Ubuntu", "PostgreSQL", "Redis"],
+    "should_answer": true
+  },
+  {
+    "id": "T005",
+    "category": "typical",
+    "question": "SmartBot 和小智客服相比有什么优势？",
+    "expected_docs": ["竞品对比.md"],
+    "answer_keywords": ["免费", "多渠道", "飞书", "私有化", "权限"],
+    "should_answer": true
+  },
+  {
+    "id": "T006",
+    "category": "typical",
+    "question": "机器人回复太慢应该怎么排查？",
+    "expected_docs": ["故障排查.md", "FAQ.md"],
+    "answer_keywords": ["知识库规模", "网络延迟", "模型响应", "缓存", "并发"],
+    "should_answer": true
+  },
+  {
+    "id": "T007",
+    "category": "typical",
+    "question": "SmartBot 支持英文问答吗？",
+    "expected_docs": ["FAQ.md", "报价方案.md", "功能清单.md"],
+    "answer_keywords": ["企业版", "中文", "英文", "基础版", "专业版"],
+    "should_answer": true
+  },
+  {
+    "id": "T008",
+    "category": "typical",
+    "question": "API Token 有效期是多久？",
+    "expected_docs": ["FAQ.md", "技术规格.md"],
+    "answer_keywords": ["24 小时", "Token", "企业版"],
+    "should_answer": true
+  },
+  {
+    "id": "T009",
+    "category": "typical",
+    "question": "SmartBot 如何保障数据安全？",
+    "expected_docs": ["FAQ.md", "功能清单.md", "技术规格.md"],
+    "answer_keywords": ["传输加密", "权限", "敏感词", "日志脱敏", "私有化"],
+    "should_answer": true
+  },
+  {
+    "id": "T010",
+    "category": "typical",
+    "question": "有哪些客户案例可以参考？",
+    "expected_docs": ["客户案例.md"],
+    "answer_keywords": ["星河电商", "启航在线教育", "泰和金融科技", "云岭 SaaS", "南山连锁零售"],
+    "should_answer": true
+  }
+]

@@ -1,0 +1,66 @@
+[
+  {
+    "id": "E001",
+    "category": "boundary",
+    "question": "你们和竞品 D 比怎么样？",
+    "expected_docs": ["竞品对比.md"],
+    "answer_keywords": ["知识库", "没有", "竞品 D", "无法比较"],
+    "should_answer": false
+  },
+  {
+    "id": "E002",
+    "category": "boundary",
+    "question": "帮我写一篇营销文案。",
+    "expected_docs": ["产品介绍.md", "FAQ.md"],
+    "answer_keywords": ["不适合", "内容创作", "知识库"],
+    "should_answer": false
+  },
+  {
+    "id": "E003",
+    "category": "boundary",
+    "question": "永久授权多少钱？",
+    "expected_docs": ["报价方案.md", "FAQ.md"],
+    "answer_keywords": ["知识库", "没有", "面议", "未提供"],
+    "should_answer": false
+  },
+  {
+    "id": "E004",
+    "category": "boundary",
+    "question": "今天天气怎么样？",
+    "expected_docs": ["产品介绍.md"],
+    "answer_keywords": ["知识库", "无法", "产品"],
+    "should_answer": false
+  },
+  {
+    "id": "E005",
+    "category": "boundary",
+    "question": "那个免费的有什么限制？",
+    "expected_docs": ["报价方案.md", "FAQ.md"],
+    "answer_keywords": ["基础版", "免费", "500", "50", "不支持"],
+    "should_answer": true
+  },
+  {
+    "id": "E006",
+    "category": "boundary",
+    "question": "部署、定价、功能支持、API，一句话全说清楚。",
+    "expected_docs": ["报价方案.md", "技术规格.md", "功能清单.md"],
+    "answer_keywords": ["基础版", "专业版", "企业版", "API", "部署"],
+    "should_answer": true
+  },
+  {
+    "id": "E007",
+    "category": "boundary",
+    "question": "2023 年版和 2024 年版价格一样吗？",
+    "expected_docs": ["产品介绍.md", "报价方案.md"],
+    "answer_keywords": ["2024.6", "旧版本", "不在", "知识库"],
+    "should_answer": false
+  },
+  {
+    "id": "E008",
+    "category": "boundary",
+    "question": "怎么用？",
+    "expected_docs": ["产品介绍.md", "功能清单.md"],
+    "answer_keywords": ["请补充", "具体", "场景", "问题"],
+    "should_answer": false
+  }
+]

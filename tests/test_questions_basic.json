@@ -1,0 +1,42 @@
+[
+  {
+    "id": "B001",
+    "category": "basic",
+    "question": "SmartBot 是什么？",
+    "expected_docs": ["产品介绍.md", "FAQ.md"],
+    "answer_keywords": ["智能客服", "知识库", "问答"],
+    "should_answer": true
+  },
+  {
+    "id": "B002",
+    "category": "basic",
+    "question": "SmartBot 支持微信吗？",
+    "expected_docs": ["产品介绍.md", "FAQ.md", "功能清单.md"],
+    "answer_keywords": ["支持", "微信"],
+    "should_answer": true
+  },
+  {
+    "id": "B003",
+    "category": "basic",
+    "question": "SmartBot 有哪些版本？",
+    "expected_docs": ["报价方案.md", "FAQ.md"],
+    "answer_keywords": ["基础版", "专业版", "企业版"],
+    "should_answer": true
+  },
+  {
+    "id": "B004",
+    "category": "basic",
+    "question": "专业版多少钱？",
+    "expected_docs": ["报价方案.md", "FAQ.md"],
+    "answer_keywords": ["299", "元/月", "专业版"],
+    "should_answer": true
+  },
+  {
+    "id": "B005",
+    "category": "basic",
+    "question": "SmartBot 支持哪些文档格式？",
+    "expected_docs": ["FAQ.md", "功能清单.md"],
+    "answer_keywords": ["Markdown", "PDF", "Word", "HTML"],
+    "should_answer": true
+  }
+]
